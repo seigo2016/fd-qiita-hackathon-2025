@@ -26,6 +26,7 @@ export default [
       route('schedule', 'routes/worker.doctor.schedule.tsx'),
       route('consultation/:id', 'routes/worker/doctor/consultation/$id.tsx'),
       route('patients', 'routes/worker/doctor/patients.tsx'),
+      route('patients/:id', 'routes/worker/doctor/patients/$id.tsx'),
       route('medical-records/:id/edit', 'routes/worker/doctor/medical-records/$id.edit.tsx'),
     ]),
 

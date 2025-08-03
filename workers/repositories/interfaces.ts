@@ -74,6 +74,7 @@ export interface QuestionnaireRepository extends Repository<Questionnaire> {
 // カルテリポジトリ
 export interface MedicalRecordRepository extends Repository<MedicalRecord> {
   findByAppointmentId(appointmentId: number): Promise<MedicalRecord | null>
+  findByPatientId(patientId: number): Promise<MedicalRecord[]>
 }
 
 
